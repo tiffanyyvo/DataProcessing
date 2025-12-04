@@ -1,6 +1,4 @@
-# main.py
-
-from db import InMemoryDB
+from dp import InMemoryDB
 
 
 def print_result(label: str, value):

@@ -1,6 +1,4 @@
 from typing import Dict, Optional
-
-
 class InMemoryDB:
 
     def __init__(self) -> None:
